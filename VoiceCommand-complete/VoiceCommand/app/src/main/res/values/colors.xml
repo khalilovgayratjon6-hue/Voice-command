@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="void_black">#FF05060F</color>
+    <color name="plasma_cyan">#FF35E6FF</color>
+    <color name="plasma_violet">#FF8B5CFF</color>
+    <color name="plasma_magenta">#FFFF4FD8</color>
+</resources>
